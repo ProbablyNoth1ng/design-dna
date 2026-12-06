@@ -1,0 +1,12 @@
+﻿# Changelog
+
+## 0.1.0 — 2026-12-06 (local prerelease)
+
+- Design DNA skill with adaptive discovery, design workflow and review guidance.
+- Design brief and DESIGN.md templates; 30 linked resources in six categories.
+- Claude Code and portable Agent Plugins manifests sharing the canonical skill.
+- Installation paths for Codex, Claude Code, Cursor, Copilot, Gemini CLI and OpenCode.
+- Repository reduced to the skill and supporting documentation.
+- Previous infrastructure and original edited documents preserved in the ignored
+  _local-archive directory; active instructions use the bundled catalog directly.
+- Public release and original-material license remain pending owner decisions.

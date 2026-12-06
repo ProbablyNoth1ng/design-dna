@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design DNA"
+  short_description: "Purposeful web design, references and UI polish"
+  default_prompt: "Use $design-dna to design or improve this interface within my existing stack."
+policy:
+  allow_implicit_invocation: true

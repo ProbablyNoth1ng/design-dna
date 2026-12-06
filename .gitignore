@@ -1,0 +1,6 @@
+﻿# Local material outside the maintained skill
+/_local-archive/
+
+# Private local files
+.env
+*.log

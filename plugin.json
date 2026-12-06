@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "design-dna",
+  "version": "0.1.0",
+  "description": "Purposeful web design, adaptive discovery and thirty curated resources"
+}

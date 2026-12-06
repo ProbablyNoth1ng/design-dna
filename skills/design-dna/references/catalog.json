@@ -1,0 +1,804 @@
+{
+  "version": "0.1.0",
+  "resources": [
+    {
+      "id": "lapa-ninja",
+      "name": "Lapa Ninja",
+      "category": "References",
+      "officialUrl": "https://www.lapa.ninja/",
+      "type": "gallery",
+      "whenToUse": "Marketing landing page composition and section sequence",
+      "whatToTake": "Borrow content hierarchy and section rhythm; never mirror screenshots.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "landing",
+        "marketing",
+        "composition"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "reference",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "landbook",
+      "name": "Landbook: Local business",
+      "category": "References",
+      "officialUrl": "https://land-book.com/design/website/local-business",
+      "type": "gallery",
+      "whenToUse": "Industry-specific website references for local businesses, portfolios and other sectors",
+      "whatToTake": "Match the industry and visitor action rather than copying a SaaS homepage.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "local business",
+        "portfolio",
+        "business website",
+        "industry"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "reference",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "landingfolio",
+      "name": "Landingfolio",
+      "category": "References",
+      "officialUrl": "https://www.landingfolio.com/",
+      "type": "gallery",
+      "whenToUse": "Specific hero, pricing, FAQ or testimonial patterns",
+      "whatToTake": "Use two or three matching section patterns, not an entire page recipe.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "hero",
+        "pricing",
+        "FAQ",
+        "sections",
+        "landing"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "reference",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "navbar-gallery",
+      "name": "Navbar Gallery",
+      "category": "References",
+      "officialUrl": "https://www.navbar.gallery/",
+      "type": "gallery",
+      "whenToUse": "Navigation patterns, menus and responsive navigation",
+      "whatToTake": "Choose navigation by information architecture; a small site may need a simple menu.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "navigation",
+        "menu",
+        "responsive"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "reference",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "footer-design",
+      "name": "Footer.design",
+      "category": "References",
+      "officialUrl": "https://www.footer.design/",
+      "type": "gallery",
+      "whenToUse": "Footer hierarchy, links, contact and CTA grouping",
+      "whatToTake": "Borrow link grouping and contact hierarchy, keeping authentic content.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "footer",
+        "contact",
+        "CTA"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "reference",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "mobbin",
+      "name": "Mobbin",
+      "category": "References",
+      "officialUrl": "https://mobbin.com/",
+      "type": "gallery",
+      "whenToUse": "Real product flows, onboarding, dashboard and settings patterns",
+      "whatToTake": "Inspect the relevant product flow when access permits; do not mirror protected screens.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "dashboard",
+        "onboarding",
+        "settings",
+        "product flow"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "reference",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "saasframe",
+      "name": "SaaSFrame",
+      "category": "References",
+      "officialUrl": "https://www.saasframe.io/",
+      "type": "gallery",
+      "whenToUse": "SaaS marketing and pricing references",
+      "whatToTake": "Use for SaaS marketing; prefer industry references for local businesses.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "SaaS",
+        "marketing",
+        "pricing"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "reference",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "ui-gradients",
+      "name": "uiGradients",
+      "category": "Color",
+      "officialUrl": "https://uigradients.com/",
+      "type": "color-tool",
+      "whenToUse": "A purposeful CSS gradient, not a full color system",
+      "whatToTake": "Use one purposeful accent; a gradient is not a full palette.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "gradient",
+        "color",
+        "accent"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "licensed",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "realtime-colors",
+      "name": "Realtime Colors",
+      "category": "Color",
+      "officialUrl": "https://www.realtimecolors.com/",
+      "type": "color-tool",
+      "whenToUse": "Preview palette roles on an interface",
+      "whatToTake": "Preview text, surface and accent roles; check actual contrast.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "palette",
+        "color",
+        "preview"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "tool-link",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "radix-colors",
+      "name": "Radix Colors",
+      "category": "Color",
+      "officialUrl": "https://www.radix-ui.com/colors",
+      "type": "color-tool",
+      "whenToUse": "Structured color scales and UI states",
+      "whatToTake": "Borrow systematic state scales without replacing established brand identity.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "color",
+        "states",
+        "scales"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "oklch-color-picker",
+      "name": "OKLCH Color Picker",
+      "category": "Color",
+      "officialUrl": "https://oklch.com/",
+      "type": "color-tool",
+      "whenToUse": "Controlled lightness/chroma variations",
+      "whatToTake": "Adjust lightness and chroma deliberately; still verify contrast.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "color",
+        "lightness",
+        "chroma"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "tool-link",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "fontshare",
+      "name": "Fontshare",
+      "category": "Typography",
+      "officialUrl": "https://www.fontshare.com/",
+      "type": "typography-tool",
+      "whenToUse": "Expressive font families; check language coverage and license",
+      "whatToTake": "Choose expressive display/body families; verify glyph coverage and font-specific rights.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "font",
+        "typography",
+        "display"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "fontpair",
+      "name": "Fontpair",
+      "category": "Typography",
+      "officialUrl": "https://fontpair.co/",
+      "type": "typography-tool",
+      "whenToUse": "Heading and body font combinations",
+      "whatToTake": "Test heading/body pairings with real content before adopting.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "font",
+        "pairing",
+        "typography"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "reference",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "typescale",
+      "name": "Typescale",
+      "category": "Typography",
+      "officialUrl": "https://typescale.com/",
+      "type": "typography-tool",
+      "whenToUse": "Consistent type hierarchy and responsive sizes",
+      "whatToTake": "Translate a consistent responsive scale into existing design tokens.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "typography",
+        "scale",
+        "responsive"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "tool-link",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "fontsource",
+      "name": "Fontsource",
+      "category": "Typography",
+      "officialUrl": "https://fontsource.org/",
+      "type": "typography-tool",
+      "whenToUse": "Self-host supported open-source fonts",
+      "whatToTake": "Self-host only fonts whose license and language coverage have been checked.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "font",
+        "self host",
+        "typography"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "lucide",
+      "name": "Lucide",
+      "category": "Graphics",
+      "officialUrl": "https://lucide.dev/",
+      "type": "graphics",
+      "whenToUse": "Consistent general-purpose icons",
+      "whatToTake": "Use one consistent stroke family; avoid a new icon on every decorative element.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "icons",
+        "SVG"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "tabler-icons",
+      "name": "Tabler Icons",
+      "category": "Graphics",
+      "officialUrl": "https://tabler.io/icons",
+      "type": "graphics",
+      "whenToUse": "Alternative consistent SVG icon family",
+      "whatToTake": "Choose one SVG family and preserve an established icon set.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "icons",
+        "SVG"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "hero-patterns",
+      "name": "Hero Patterns",
+      "category": "Graphics",
+      "officialUrl": "https://heropatterns.com/",
+      "type": "graphics",
+      "whenToUse": "Lightweight repeating SVG background textures",
+      "whatToTake": "Use low contrast lightweight textures; preserve legibility.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "texture",
+        "background",
+        "SVG"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "heroui",
+      "name": "HeroUI",
+      "category": "UI",
+      "officialUrl": "https://heroui.com/en/docs/react/getting-started",
+      "type": "component-library",
+      "whenToUse": "Integrated compatible React UI foundation",
+      "whatToTake": "Verify installed React and styling requirements before choosing this foundation.",
+      "avoidWhen": "Existing framework is incompatible or no matching component need.",
+      "tags": [
+        "components",
+        "foundation",
+        "react"
+      ],
+      "compatibility": {
+        "frameworks": [
+          "react"
+        ],
+        "conditions": "Verify exact upstream React/styling versions; preserve the current kit.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "shadcn-ui",
+      "name": "shadcn/ui",
+      "category": "UI",
+      "officialUrl": "https://ui.shadcn.com/",
+      "type": "component-library",
+      "whenToUse": "Customizable component source and primitives",
+      "whatToTake": "Own and customize component source; avoid an unmodified default appearance.",
+      "avoidWhen": "Existing framework is incompatible or no matching component need.",
+      "tags": [
+        "components",
+        "foundation",
+        "react"
+      ],
+      "compatibility": {
+        "frameworks": [
+          "react"
+        ],
+        "conditions": "Verify exact upstream React/styling versions; preserve the current kit.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "shadcnblocks",
+      "name": "Shadcnblocks",
+      "category": "UI",
+      "officialUrl": "https://www.shadcnblocks.com/",
+      "type": "component-library",
+      "whenToUse": "Complete sections; check block-specific rights",
+      "whatToTake": "Use compatible sections only after checking block-specific terms.",
+      "avoidWhen": "Existing framework is incompatible or no matching component need.",
+      "tags": [
+        "sections",
+        "blocks",
+        "hero",
+        "pricing"
+      ],
+      "compatibility": {
+        "frameworks": [
+          "react"
+        ],
+        "conditions": "Verify exact upstream React/styling versions; preserve the current kit.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "kibo-ui",
+      "name": "Kibo UI",
+      "category": "UI",
+      "officialUrl": "https://www.kibo-ui.com/docs",
+      "type": "component-library",
+      "whenToUse": "Specialized composite components in compatible shadcn projects",
+      "whatToTake": "Use composite specialist components in an existing compatible shadcn foundation.",
+      "avoidWhen": "Existing framework is incompatible or no matching component need.",
+      "tags": [
+        "components",
+        "specialist",
+        "dropzone"
+      ],
+      "compatibility": {
+        "frameworks": [
+          "react"
+        ],
+        "conditions": "Verify exact upstream React/styling versions; preserve the current kit.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "react-bits",
+      "name": "React Bits",
+      "category": "UI",
+      "officialUrl": "https://reactbits.dev/",
+      "type": "component-library",
+      "whenToUse": "Purposeful creative React interactions and effects",
+      "whatToTake": "Choose one purposeful effect; verify keyboard, reduced motion and performance.",
+      "avoidWhen": "Existing framework is incompatible or no matching component need.",
+      "tags": [
+        "animation",
+        "interaction",
+        "effects"
+      ],
+      "compatibility": {
+        "frameworks": [
+          "react"
+        ],
+        "conditions": "Verify exact upstream React/styling versions; preserve the current kit.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "sonner",
+      "name": "Sonner",
+      "category": "UI",
+      "officialUrl": "https://sonner.emilkowal.ski/",
+      "type": "component-library",
+      "whenToUse": "Non-blocking toast feedback",
+      "whatToTake": "Add non-blocking feedback only where a toast serves the interaction.",
+      "avoidWhen": "Existing framework is incompatible or no matching component need.",
+      "tags": [
+        "toast",
+        "feedback",
+        "notification"
+      ],
+      "compatibility": {
+        "frameworks": [
+          "react"
+        ],
+        "conditions": "Verify exact upstream React/styling versions; preserve the current kit.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "cmdk",
+      "name": "cmdk",
+      "category": "UI",
+      "officialUrl": "https://github.com/dip/cmdk",
+      "type": "component-library",
+      "whenToUse": "Command palette and action search",
+      "whatToTake": "Use for command search in complex products; a small site may not need it.",
+      "avoidWhen": "Existing framework is incompatible or no matching component need.",
+      "tags": [
+        "command palette",
+        "search",
+        "actions"
+      ],
+      "compatibility": {
+        "frameworks": [
+          "react"
+        ],
+        "conditions": "Verify exact upstream React/styling versions; preserve the current kit.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "kokonut-ui",
+      "name": "Kokonut UI",
+      "category": "UI",
+      "officialUrl": "https://kokonutui.com/",
+      "type": "component-library",
+      "whenToUse": "Creative components for compatible React/shadcn projects",
+      "whatToTake": "Add a matching creative component to a compatible React/shadcn setup.",
+      "avoidWhen": "Existing framework is incompatible or no matching component need.",
+      "tags": [
+        "components",
+        "creative",
+        "react"
+      ],
+      "compatibility": {
+        "frameworks": [
+          "react"
+        ],
+        "conditions": "Verify exact upstream React/styling versions; preserve the current kit.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "unslop",
+      "name": "Unslop",
+      "category": "Review",
+      "officialUrl": "https://github.com/heydamir/unslop",
+      "type": "review-tool",
+      "whenToUse": "External targeted UI polish skill",
+      "whatToTake": "Link external skill; focus on the two or three biggest polish issues.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "review",
+        "polish",
+        "clutter"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "licensed",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable",
+      "category": "Review",
+      "officialUrl": "https://impeccable.style/",
+      "type": "review-tool",
+      "whenToUse": "Structured critique and polish workflow",
+      "whatToTake": "Use separately available critique guidance; never silently overwrite an installed skill.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "review",
+        "critique",
+        "polish"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "pick-ui-library",
+      "name": "Pick UI Library (Emil Kowalski)",
+      "category": "Review",
+      "officialUrl": "https://github.com/emilkowalski/skills/blob/main/skills/pick-ui-library/SKILL.md",
+      "type": "review-tool",
+      "whenToUse": "Emil Kowalski’s specialist-library selection guidance",
+      "whatToTake": "Select specialists by functional need rather than automatically installing a full kit.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "library",
+        "specialist",
+        "selection"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    },
+    {
+      "id": "agentation",
+      "name": "Agentation",
+      "category": "Review",
+      "officialUrl": "https://www.agentation.com/",
+      "type": "review-tool",
+      "whenToUse": "Visual annotations and structured feedback for a coding agent",
+      "whatToTake": "Use supplied structured annotations; do not assume the integration is installed.",
+      "avoidWhen": "The resource does not address the requested subtask.",
+      "tags": [
+        "annotations",
+        "feedback",
+        "review"
+      ],
+      "compatibility": {
+        "frameworks": [],
+        "conditions": "Framework-independent guidance; verify any specific implementation.",
+        "status": "unverified"
+      },
+      "access": "unknown",
+      "distribution": "upstream",
+      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "lastVerifiedAt": null,
+      "verificationStatus": "unverified",
+      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+    }
+  ]
+}
