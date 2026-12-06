@@ -3,7 +3,8 @@
 Original workflow and catalog commentary are authored for this repository.
 Adaptive discovery is inspired by the conversational style of [Superpowers](https://github.com/obra/superpowers/tree/main/skills/brainstorming); no Superpowers skill text is bundled.
 The owner-supplied plan Appendix A is the resource inventory. All original seed URLs
-are preserved; corrupted seed prose was reconstructed in English from the plan.
+are preserved except Landbook, whose local-business URL now points to the main gallery;
+corrupted seed prose was reconstructed in English from the plan.
 
 ## Linked resources (not bundled)
 
@@ -15,7 +16,7 @@ Authors not confirmed here must be checked upstream before reuse.
 | Resource | Purpose | Distribution | Terms verification |
 |---|---|---|---|
 | [Lapa Ninja](https://www.lapa.ninja/) | Marketing landing page composition and section sequence | Linked only (reference) | Unknown; check upstream before use |
-| [Landbook: Local business](https://land-book.com/design/website/local-business) | Industry-specific website references for local businesses, portfolios and other sectors | Linked only (reference) | Unknown; check upstream before use |
+| [Landbook](https://land-book.com/) | Website and section references across industries, page types and styles | Linked only (reference) | Unknown; check upstream before use |
 | [Landingfolio](https://www.landingfolio.com/) | Specific hero, pricing, FAQ or testimonial patterns | Linked only (reference) | Unknown; check upstream before use |
 | [Navbar Gallery](https://www.navbar.gallery/) | Navigation patterns, menus and responsive navigation | Linked only (reference) | Unknown; check upstream before use |
 | [Footer.design](https://www.footer.design/) | Footer hierarchy, links, contact and CTA grouping | Linked only (reference) | Unknown; check upstream before use |

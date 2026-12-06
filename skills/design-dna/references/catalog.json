@@ -29,18 +29,19 @@
     },
     {
       "id": "landbook",
-      "name": "Landbook: Local business",
+      "name": "Landbook",
       "category": "References",
-      "officialUrl": "https://land-book.com/design/website/local-business",
+      "officialUrl": "https://land-book.com/",
       "type": "gallery",
-      "whenToUse": "Industry-specific website references for local businesses, portfolios and other sectors",
-      "whatToTake": "Match the industry and visitor action rather than copying a SaaS homepage.",
+      "whenToUse": "Website and section references across industries, page types and styles",
+      "whatToTake": "Filter by the relevant industry, page type or section and match the visitor action.",
       "avoidWhen": "The resource does not address the requested subtask.",
       "tags": [
         "local business",
         "portfolio",
         "business website",
-        "industry"
+        "industry",
+        "sections"
       ],
       "compatibility": {
         "frameworks": [],
@@ -52,7 +53,7 @@
       "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
       "lastVerifiedAt": null,
       "verificationStatus": "unverified",
-      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+      "provenance": "Owner-supplied implementation plan Appendix A; local-business seed URL broadened to the gallery homepage; corrupted seed prose reconstructed in English."
     },
     {
       "id": "landingfolio",

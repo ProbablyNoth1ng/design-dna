@@ -9,4 +9,4 @@
 - Repository reduced to the skill and supporting documentation.
 - Previous infrastructure and original edited documents preserved in the ignored
   _local-archive directory; active instructions use the bundled catalog directly.
-- Public release and original-material license remain pending owner decisions.
+- Public release remains pending the owner's decision; original repository material is MIT-licensed.

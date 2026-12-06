@@ -9,7 +9,7 @@ and next verification step. No matches is valid; never invent a catalog entry.
 
 | Need | Start here |
 |---|---|
-| Local business marketing | Landbook; relevant industry examples beyond catalog if needed |
+| Industry-specific websites / portfolios | Landbook; filter by industry, page type or section |
 | Landing composition / section | Lapa Ninja / Landingfolio |
 | Navigation / footer | Navbar Gallery / Footer.design |
 | Product flow / SaaS pricing | Mobbin (check access) / SaaSFrame |

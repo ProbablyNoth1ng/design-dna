@@ -61,6 +61,20 @@ Review 4. Only original commentary and links are included. Pricing, access,
 compatibility and licenses require verification before adopting upstream material.
 See [third-party notices](THIRD_PARTY_NOTICES.md).
 
+## Curated resources
+
+These are links to external sites, tools and libraries in the
+[catalog](skills/design-dna/references/catalog.json), not bundled dependencies.
+
+| Category | Resources |
+|---|---|
+| Website references (7) | [Lapa Ninja](https://www.lapa.ninja/), [Landbook](https://land-book.com/), [Landingfolio](https://www.landingfolio.com/), [Navbar Gallery](https://www.navbar.gallery/), [Footer.design](https://www.footer.design/), [Mobbin](https://mobbin.com/), [SaaSFrame](https://www.saasframe.io/) |
+| Color (4) | [uiGradients](https://uigradients.com/), [Realtime Colors](https://www.realtimecolors.com/), [Radix Colors](https://www.radix-ui.com/colors), [OKLCH Color Picker](https://oklch.com/) |
+| Typography (4) | [Fontshare](https://www.fontshare.com/), [Fontpair](https://fontpair.co/), [Typescale](https://typescale.com/), [Fontsource](https://fontsource.org/) |
+| Graphics (3) | [Lucide](https://lucide.dev/), [Tabler Icons](https://tabler.io/icons), [Hero Patterns](https://heropatterns.com/) |
+| UI libraries and components (8) | [HeroUI](https://heroui.com/en/docs/react/getting-started), [shadcn/ui](https://ui.shadcn.com/), [Shadcnblocks](https://www.shadcnblocks.com/), [Kibo UI](https://www.kibo-ui.com/docs), [React Bits](https://reactbits.dev/), [Sonner](https://sonner.emilkowal.ski/), [cmdk](https://github.com/dip/cmdk), [Kokonut UI](https://kokonutui.com/) |
+| Review and feedback (4) | [Unslop](https://github.com/heydamir/unslop), [Impeccable](https://impeccable.style/), [Pick UI Library (Emil Kowalski)](https://github.com/emilkowalski/skills/blob/main/skills/pick-ui-library/SKILL.md), [Agentation](https://www.agentation.com/) |
+
 The host supplies conversation, browser and coding tools. Technical integrations
 use the host's available documentation tools or official documentation. Outputs
 follow the requested scope: research, a brief, a specification, code changes or a
@@ -73,5 +87,8 @@ installation, application build or background process is needed to read or copy 
 Previous infrastructure and original versions of edited documents are preserved
 locally under `_local-archive/`, excluded by `.gitignore` and outside the skill.
 
-See [contributing](CONTRIBUTING.md), [changelog](CHANGELOG.md) and [LICENSE](LICENSE).
+The original repository material is available under the [MIT License](LICENSE).
+External resources linked above retain their own terms; see
+[third-party notices](THIRD_PARTY_NOTICES.md). See also [contributing](CONTRIBUTING.md)
+and the [changelog](CHANGELOG.md).
 Version 0.1.0 remains a local prerelease; no public release or deployment is claimed.
