@@ -1,6 +1,11 @@
 # Two research tracks
 
-Visual: use the host browser/search/image inspection. Choose examples by actual
+Visual: use the host browser/search/image inspection. View concrete pages and images;
+search results and a gallery README do not count as inspected references. For full
+website builds cover all six catalog categories with at least one suitable source
+each. Replace inaccessible sources and log inapplicable sources separately. For
+every applied source record observation → principle → product adaptation → exact
+application. Compare three substantially different directions. Choose examples by actual
 industry, audience action and visual direction. Record URL or attachment handle,
 observed details, source status (verified/unverified/inaccessible/user-supplied),
 access restrictions and what to borrow. Track provenance separately from inspection:

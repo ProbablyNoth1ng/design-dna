@@ -10,8 +10,9 @@ and actual verification limits in COMPATIBILITY.md.
 
 Preserve stable resource IDs and the 30-entry/six-category inventory unless an
 owner-approved catalog change explicitly updates the inventory and documentation.
-Unknown access, compatibility and terms stay unknown until verified. Link upstream
-assets and skills instead of copying them.
+Unknown access, compatibility and terms stay unknown until verified. The three
+vendored skills are pinned snapshots with full provenance and licenses; update them
+deliberately and rerun archive tests. Other upstream assets stay linked.
 
 For documentation changes, check local links, catalog JSON, resource counts and
 agent metadata. Use examples/evaluation-cases.md for behavior changes; record only

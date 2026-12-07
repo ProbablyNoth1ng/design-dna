@@ -4,3 +4,8 @@
 # Private local files
 .env
 *.log
+/dist/
+/bundles/
+/tests/
+/scripts/
+__pycache__/

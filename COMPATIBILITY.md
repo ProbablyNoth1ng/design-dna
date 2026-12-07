@@ -1,6 +1,9 @@
 # Agent compatibility and installation
 
 Design DNA has one canonical skill: [skills/design-dna](skills/design-dna/).
+Version 0.2.0 bundles the pinned Unslop, Pick UI Library and Impeccable instructions
+inside that folder. Run `python scripts/build_bundle.py` to produce the four ZIPs
+described in README. Every package includes its own skill materials and licenses.
 The same instructions, catalog and templates are used by every client. Copy the
 whole directory, including references and assets. `agents/openai.yaml` is optional
 Codex display metadata; it does not make the skill OpenAI-only.
@@ -82,6 +85,18 @@ hosts discover the same root `skills/` directory. OpenAI documents this format f
 ChatGPT and Codex distribution; local marketplace availability depends on the
 surface. Direct skill installation above is independent of marketplace setup.
 The manifest does not install or publish itself.
+
+## 0.2.0 status
+
+| Environment | Status | Evidence / limit |
+|---|---|---|
+| Local archive builder and extracted relative paths | Verified | Python unittest checks reproducibility, required files and licenses |
+| Claude Code plugin manifest | Verified | `claude plugin validate .` locally; plugin execution is a separate check |
+| Codex direct skill layout | Documented | Archive layout checked locally; host invocation in another project unverified |
+| Browser Claude ZIP use | Documented | Self-contained ZIP checked locally; upload and agent execution unverified |
+| Other Agent Skills clients | Documented | Skill layout checked locally; host execution unverified |
+| Agentation MCP annotation cycle | Unavailable | Requires a running compatible UI and MCP-connected agent |
+| Impeccable scanner | Unavailable in bundle | Reference-based critique is available via its fallback |
 
 ## Verification and sources
 

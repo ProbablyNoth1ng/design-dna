@@ -2,7 +2,7 @@
 name: design-dna
 description: Use when designing, building, redesigning or reviewing websites and web app interfaces, choosing visual direction, researching design references, selecting UI components, typography, color and layout, or polishing generic AI-generated interfaces. Also use when explicitly invoked as Design DNA. Excludes backend-only work and unrelated coding; tiny visual fixes need no discovery interview.
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Design DNA
@@ -56,7 +56,9 @@ that remains unresolved. Plan-only instructions authorize a plan.
 
 ## Research and select
 
-Choose 1–3 relevant visual examples by industry, objective and aesthetic. Record
+For full website builds, follow [workflow](references/workflow.md): inspect at least
+one appropriate source from each of the six categories, then compare three distinct
+directions. For narrower work choose 1–3 relevant visual examples. Record
 the URL, what was actually observed, the principle to borrow and access limitations.
 User references may be URLs, screenshots, text or local attachment handles. Having
 no references is valid: research suitable examples when tools and permission allow.
@@ -109,9 +111,13 @@ Use the [review checklist](references/review-checklist.md). Inspect the renderin
 when possible, including mobile/desktop, keyboard/focus, content hierarchy, contrast,
 necessary loading/empty/error states and reduced motion. Fix the biggest scoped
 issues first, at most three findings per pass. For review-only scope, report fixes
-without applying them. Use Unslop or Impeccable only if
-separately available; supplied Agentation annotations are feedback, not evidence
-that its integration is installed. Disclose unavailable preview and verification.
+without applying them. For full builds, read the local
+[Unslop](vendor/unslop/SKILL.md) and [Impeccable](vendor/impeccable/SKILL.md)
+instructions at review time; use [Pick UI Library](vendor/pick-ui-library/SKILL.md)
+for concrete component choices. Load these progressively, without requiring
+separate installations. Read [integrations](references/integrations.md) for
+Impeccable's launcher fallback and Agentation feedback. Disclose unavailable
+preview and verification.
 
 Deliver actual changes or specification, selected sources and observations,
 assumptions, checks run, limitations and any real next step. Distinguish built,

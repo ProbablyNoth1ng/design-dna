@@ -1,65 +1,61 @@
-﻿# Design DNA
+# Design DNA 0.2.0
 
-A portable design skill with adaptive discovery, templates and 30 curated resources
-for web design, reference research, visual direction, component selection and UI
-review. It preserves the existing stack and works within the host agent's capabilities.
+Design DNA is a portable skill for researching, choosing, building and refining
+web interfaces. Its single entry point is [the main skill](skills/design-dna/SKILL.md).
+The skill includes pinned Unslop instructions for targeted visual fixes, Pick UI
+Library for component selection, and Impeccable for critique. Agentation is an
+optional external annotation integration. The [30-resource catalog](skills/design-dna/references/catalog.json)
+links to external resources selected for each project.
 
-## Install and invoke
+## Install
 
-For Claude Code, this repository is a ready-to-load plugin. From its root:
+Copy `skills/design-dna/` into your agent's skill directory.
 
-```sh
-claude --plugin-dir .
+Preserve independently installed user skills. See [compatibility](COMPATIBILITY.md),
+[pinned revisions](skills/design-dna/vendor/PROVENANCE.md) and
+[third-party notices](THIRD_PARTY_NOTICES.md).
+
+## How the agent makes design decisions
+
+```mermaid
+flowchart TD
+    A[Read the request] --> B[Inspect the project and available tools]
+    B --> C[Capture the brief and constraints]
+    C --> D{Decision mode}
+    D -->|Autonomous| E[Choose and document decisions]
+    D -->|Collaborative| F[Discuss unresolved choices with the user]
+    E --> G[Filter resources by relevance and constraints]
+    F --> G
+    G --> H[Inspect concrete visual references]
+    H --> I[Compare three distinct design directions]
+    I --> J[Select a direction and adapt reference principles]
+    J --> K[Test typography and palette with real content]
+    K --> L[Choose compatible UI libraries and components]
+    L --> M[Select graphics and purposeful interactions]
+    M --> N[Record decisions and source evidence in DESIGN.md]
+    N --> O[Implement the website]
+    O --> P[Inspect desktop and mobile layouts]
+    P --> Q[Apply Unslop and fix findings]
+    Q --> R[Run Impeccable critique and fix findings]
+    R --> S[Recheck visuals, accessibility and behavior]
+    S --> T[Deliver results and verification limits]
+    T --> U{Agentation feedback available?}
+    U -->|Yes| V[Read annotations and make scoped fixes]
+    V --> S
+    U -->|No| W[Finish]
 ```
 
-Then invoke `/design-dna:design-dna` in that session. The root `plugin.json` also
-provides a portable Agent Plugins package. Both manifests use the same `skills/`
-directory; they do not introduce a separate application or background process.
+A complete brief or “you decide” allows autonomous work within the requested
+scope. Collaborative work discusses unresolved choices in sequence. Research,
+planning, creation, redesign and small edits enter at different stages.
+Installation does not prove execution. Reference research must affect the result;
+reuse design principles without reproducing another brand. Review must lead to
+fixes when edits are authorized. The agent discloses tool and verification limits.
 
-See [compatibility and installation](COMPATIBILITY.md) for Claude Code, Codex,
-Cursor, GitHub Copilot / VS Code, Gemini CLI and OpenCode, including permanent
-standalone skill destinations and verification limits.
-
-Copy the complete [skills/design-dna](skills/design-dna/) directory into your host's
-skill directory. Keep its references, assets and agent metadata together;
-SKILL.md alone is not the complete skill. Installation locations vary by host.
-
-In Codex, invoke `$design-dna` after installing it, or ask your host to use Design DNA.
-Automatic selection depends on the host. Installation does not start an interview.
-
-Examples:
-
-- Use Design DNA to build a landing page for a local coffee shop.
-- Skip all, choose the visual direction for my portfolio.
-- Research references for a dental clinic; don't implement yet.
-- Review this dashboard. Keep the existing library; report three issues only.
-- Fix spacing in this Django screen; preserve everything else.
-
-**You can skip the discovery questions. Design DNA will choose reasonable defaults,
-but the result may be less tailored to your business, audience, or visual preferences.**
-
-Guided mode normally asks one relevant question at a time; quick mode asks at most
-three. Complete briefs skip repeated questions. Targeted fixes start with inspection.
-Research-only and plan-only requests preserve that scope.
-
-## Skill contents
-
-- [SKILL.md](skills/design-dna/SKILL.md): entry points, workflow and delivery rules.
-- [Discovery](skills/design-dna/references/discovery.md): adaptive questions and skip mode.
-- [Workflow](skills/design-dna/references/workflow.md): design, implementation and direct entry.
-- [Research](skills/design-dna/references/research.md): source inspection and technical documentation.
-- [Resource selection](skills/design-dna/references/resource-selection.md): constraints and routing.
-- [Catalog](skills/design-dna/references/catalog.json): all 30 resources, links and editorial descriptions.
-- [Review checklist](skills/design-dna/references/review-checklist.md): UI quality and accessibility.
-- [Design brief](skills/design-dna/assets/design-brief.template.md) and
-  [DESIGN.md](skills/design-dna/assets/DESIGN.template.md): editable templates.
-- [Agent metadata](skills/design-dna/agents/openai.yaml): optional Codex display name and invocation prompt; other clients use SKILL.md.
-- [Evaluation cases](examples/evaluation-cases.md): manual conversation scenarios.
-
-The catalog contains References 7, Color 4, Typography 4, Graphics 3, UI 8 and
-Review 4. Only original commentary and links are included. Pricing, access,
-compatibility and licenses require verification before adopting upstream material.
-See [third-party notices](THIRD_PARTY_NOTICES.md).
+The [DESIGN.md template](skills/design-dna/assets/DESIGN.template.md) records
+direction comparisons, category coverage, provenance, components and review fixes.
+[Evaluation cases](examples/evaluation-cases.md) cover behavior. This is a local
+prerelease; no publication is claimed.
 
 ## Curated resources
 
@@ -79,16 +75,3 @@ The host supplies conversation, browser and coding tools. Technical integrations
 use the host's available documentation tools or official documentation. Outputs
 follow the requested scope: research, a brief, a specification, code changes or a
 review. Preview, filesystem access and deployment depend on the host's capabilities.
-
-## Repository scope
-
-The maintained content is the skill, its plugin manifests and supporting documentation. No dependency
-installation, application build or background process is needed to read or copy it.
-Previous infrastructure and original versions of edited documents are preserved
-locally under `_local-archive/`, excluded by `.gitignore` and outside the skill.
-
-The original repository material is available under the [MIT License](LICENSE).
-External resources linked above retain their own terms; see
-[third-party notices](THIRD_PARTY_NOTICES.md). See also [contributing](CONTRIBUTING.md)
-and the [changelog](CHANGELOG.md).
-Version 0.1.0 remains a local prerelease; no public release or deployment is claimed.

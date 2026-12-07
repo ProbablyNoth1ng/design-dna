@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "resources": [
     {
       "id": "lapa-ninja",
@@ -717,11 +717,11 @@
         "status": "unverified"
       },
       "access": "unknown",
-      "distribution": "licensed",
-      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "distribution": "bundled",
+      "licenseNotes": "Pinned instructions and upstream license are included under vendor/; see vendor/PROVENANCE.md.",
       "lastVerifiedAt": null,
-      "verificationStatus": "unverified",
-      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+      "verificationStatus": "pinned-snapshot",
+      "provenance": "Upstream commit and local omissions recorded in vendor/PROVENANCE.md."
     },
     {
       "id": "impeccable",
@@ -730,7 +730,7 @@
       "officialUrl": "https://impeccable.style/",
       "type": "review-tool",
       "whenToUse": "Structured critique and polish workflow",
-      "whatToTake": "Use separately available critique guidance; never silently overwrite an installed skill.",
+      "whatToTake": "Use bundled critique references; the instrumental scanner is not bundled.",
       "avoidWhen": "The resource does not address the requested subtask.",
       "tags": [
         "review",
@@ -743,11 +743,11 @@
         "status": "unverified"
       },
       "access": "unknown",
-      "distribution": "upstream",
-      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "distribution": "bundled",
+      "licenseNotes": "Pinned instructions and upstream license are included under vendor/; see vendor/PROVENANCE.md.",
       "lastVerifiedAt": null,
-      "verificationStatus": "unverified",
-      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+      "verificationStatus": "pinned-snapshot",
+      "provenance": "Upstream commit and local omissions recorded in vendor/PROVENANCE.md."
     },
     {
       "id": "pick-ui-library",
@@ -755,7 +755,7 @@
       "category": "Review",
       "officialUrl": "https://github.com/emilkowalski/skills/blob/main/skills/pick-ui-library/SKILL.md",
       "type": "review-tool",
-      "whenToUse": "Emil Kowalski’s specialist-library selection guidance",
+      "whenToUse": "Emil Kowalski's specialist-library selection guidance",
       "whatToTake": "Select specialists by functional need rather than automatically installing a full kit.",
       "avoidWhen": "The resource does not address the requested subtask.",
       "tags": [
@@ -769,11 +769,11 @@
         "status": "unverified"
       },
       "access": "unknown",
-      "distribution": "upstream",
-      "licenseNotes": "Links and original commentary only; upstream terms not verified. Check current resource-specific terms before use or redistribution.",
+      "distribution": "bundled",
+      "licenseNotes": "Pinned instructions and upstream license are included under vendor/; see vendor/PROVENANCE.md.",
       "lastVerifiedAt": null,
-      "verificationStatus": "unverified",
-      "provenance": "Owner-supplied implementation plan Appendix A; seed URLs preserved; corrupted seed prose reconstructed in English."
+      "verificationStatus": "pinned-snapshot",
+      "provenance": "Upstream commit and local omissions recorded in vendor/PROVENANCE.md."
     },
     {
       "id": "agentation",

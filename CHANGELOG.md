@@ -1,5 +1,13 @@
 ﻿# Changelog
 
+## 0.2.0 — 2026-12-07 (local prerelease)
+
+- Full-build research covers six catalog categories and compares three directions.
+- Bundled pinned Unslop, Pick UI Library and Impeccable instructions and licenses.
+- Required visual review cycle and Agentation annotation guidance.
+- Deterministic Python archive builder for four distribution formats.
+- Expanded DESIGN.md template, installation guide and verification limits.
+
 ## 0.1.0 — 2026-12-06 (local prerelease)
 
 - Design DNA skill with adaptive discovery, design workflow and review guidance.
