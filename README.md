@@ -26,18 +26,18 @@ flowchart TD
     D -->|Collaborative| F[Discuss unresolved choices with the user]
     E --> G[Filter resources by relevance and constraints]
     F --> G
-    G --> H[Inspect concrete visual references]
-    H --> I[Compare three distinct design directions]
-    I --> J[Select a direction and adapt reference principles]
+    G --> H[Inspect three complete candidate websites]
+    H --> I[Compare fit and composition; check aesthetic constraints]
+    I --> J[Choose one primary site and inspect its mobile composition]
     J --> K[Test typography and palette with real content]
     K --> L[Choose compatible UI libraries and components]
     L --> M[Select graphics and purposeful interactions]
-    M --> N[Record decisions and source evidence in DESIGN.md]
+    M --> N[Map reference observations to implementation in DESIGN.md]
     N --> O[Implement the website]
     O --> P[Inspect desktop and mobile layouts]
     P --> Q[Apply Unslop and fix findings]
     Q --> R[Run Impeccable critique and fix findings]
-    R --> S[Recheck visuals, accessibility and behavior]
+    R --> S[Recheck reference influence, coherence, expression and access]
     S --> T[Deliver results and verification limits]
     T --> U{Agentation feedback available?}
     U -->|Yes| V[Read annotations and make scoped fixes]
@@ -48,12 +48,30 @@ flowchart TD
 A complete brief or “you decide” allows autonomous work within the requested
 scope. Collaborative work discusses unresolved choices in sequence. Research,
 planning, creation, redesign and small edits enter at different stages.
+The full new-site path compares actual pages from first screen to ending, selects
+one primary reference and allows up to two supporting references for specific gaps.
+A gallery category or isolated section does not replace a site. SaaSFrame has no
+special priority; fonts, palettes, graphics and components are researched as needed,
+without a mandatory tour of the six resource categories. Small existing-site fixes
+preserve the current brand and do not restart three-site research.
 Installation does not prove execution. Reference research must affect the result;
 reuse design principles without reproducing another brand. Review must lead to
 fixes when edits are authorized. The agent discloses tool and verification limits.
+Autonomous work reports its reference choice without waiting for concept approval.
+Unavailable sources are replaced. With browsing refused, supplied screenshots can
+verify what they show; without visual evidence, the direction is an explicitly
+unverified proposal.
+
+The existing aesthetic restrictions remain. Decorative strikethroughs and marker
+strokes across headings require an explicit user request; task completion uses a
+check mark and a quiet state change. Composition, typography, product demonstration
+or interaction can supply memorability without a separate decorative gimmick.
+Review checks both cleanliness and expression, including reference influence,
+product coherence, actual fonts, mobile rhythm and access to the primary action.
 
 The [DESIGN.md template](skills/design-dna/assets/DESIGN.template.md) records
-direction comparisons, category coverage, provenance, components and review fixes.
+candidate comparisons, the primary reference, direct site/gallery provenance,
+observation-to-implementation mapping, supporting resources and review evidence.
 [Evaluation cases](examples/evaluation-cases.md) cover behavior. This is a local
 prerelease; no publication is claimed.
 

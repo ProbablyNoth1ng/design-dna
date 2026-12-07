@@ -1,5 +1,14 @@
 ﻿# Changelog
 
+## Unreleased
+
+- Full new-site research compares three complete sites and selects one primary
+  reference, including its mobile composition, with up to two supporting references.
+- Resource categories remain available on demand instead of mandatory coverage.
+- DESIGN.md records direct site/gallery URLs and verifiable reference adaptation.
+- Preserve aesthetic restrictions; decorative strikethroughs require explicit user
+  direction. Review reference influence, coherence, expression and actual fonts.
+
 ## 0.2.0 — 2026-12-07 (local prerelease)
 
 - Full-build research covers six catalog categories and compares three directions.

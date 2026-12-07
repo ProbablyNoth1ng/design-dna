@@ -7,10 +7,20 @@ kits. Rank remaining matches by task, project type, industry, tags and stack; st
 ID order breaks ties. Return 1–3 sources per subtask with why, what to take, URL
 and next verification step. No matches is valid; never invent a catalog entry.
 
+For a full new website, first find three complete candidate sites with different
+compositions, then select one primary reference under [research](research.md).
+The 1–3 source limit above is per resource subtask, not a substitute for inspecting
+those sites. Use suitable catalog sources and extra sources without privileging
+SaaSFrame. Inspect actual pages, not only gallery categories or section examples.
+Check aesthetic constraints before selection. Up to two supporting references may
+fill named gaps; choose fonts, colors, graphics and components as needed afterward.
+All six catalog categories remain available; none requires a visit for its own sake.
+
 | Need | Start here |
 |---|---|
 | Industry-specific websites / portfolios | Landbook; filter by industry, page type or section |
-| Landing composition / section | Lapa Ninja / Landingfolio |
+| Complete landing-page composition | Lapa Ninja / Landingfolio; follow through to actual sites |
+| Specific section gap in the selected direction | Relevant gallery section; record its limited supporting role |
 | Navigation / footer | Navbar Gallery / Footer.design |
 | Product flow / SaaS pricing | Mobbin (check access) / SaaSFrame |
 | Palette / scale | Realtime Colors, Radix Colors, OKLCH; uiGradients for one purposeful accent |

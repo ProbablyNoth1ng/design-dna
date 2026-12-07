@@ -56,15 +56,24 @@ that remains unresolved. Plan-only instructions authorize a plan.
 
 ## Research and select
 
-For full website builds, follow [workflow](references/workflow.md): inspect at least
-one appropriate source from each of the six categories, then compare three distinct
-directions. For narrower work choose 1–3 relevant visual examples. Record
-the URL, what was actually observed, the principle to borrow and access limitations.
+For full new website builds, follow [research](references/research.md): establish
+purpose, audience, primary action and constraints, then inspect three complete
+candidate websites with different compositions. Check aesthetic constraints before
+selecting one primary site; also inspect its mobile composition. Use up to two
+supporting references only for specific gaps. A gallery category or isolated
+section is not a full-site reference. Keep the primary site's recognizable visual
+logic while adapting the brand, content and functionality to this product.
+For narrower work use relevant examples only; small existing-site fixes do not
+restart three-site research. Record direct site URLs, separate gallery provenance,
+observations, what transfers, what changes and exact implementation locations.
 User references may be URLs, screenshots, text or local attachment handles. Having
 no references is valid: research suitable examples when tools and permission allow.
 Paid or inaccessible sources remain unverified; use public alternatives or supplied
 screenshots. If browsing is forbidden, use supplied material and label assumptions.
 
+Research fonts, palettes, graphics and components as the chosen direction needs
+them; visiting every catalog category is not required. In autonomous mode choose
+and report the primary reference without waiting for concept approval.
 For resource choices read [resource-selection](references/resource-selection.md),
 then read [catalog.json](references/catalog.json).
 The catalog has exactly 30 resources in six categories. Its editorial metadata is
@@ -94,6 +103,13 @@ reduced motion and performance. Structure pages around the primary visitor actio
 not an automatic hero/features/pricing/FAQ recipe. Use real content or clearly
 labeled placeholders. Never invent statistics, customer logos or testimonials.
 
+Keep the aesthetic constraints in [workflow](references/workflow.md). Do not use
+decorative strikethroughs or marker strokes across headings unless the user
+explicitly requests them. Completed tasks use a check mark and a quiet state
+change. Memorability may come from composition, typography, product demonstration
+or interaction; no separate decorative gimmick is required. Do not derive a visual
+concept automatically from literal associations such as tasks → paper → marker.
+
 Write/update DESIGN.md using [DESIGN template](assets/DESIGN.template.md) when
 requested scope permits design documentation writes. Skip new documentation for tiny
 targeted fixes unless requested or already maintained for these decisions. Otherwise
@@ -115,7 +131,13 @@ without applying them. For full builds, read the local
 [Unslop](vendor/unslop/SKILL.md) and [Impeccable](vendor/impeccable/SKILL.md)
 instructions at review time; use [Pick UI Library](vendor/pick-ui-library/SKILL.md)
 for concrete component choices. Load these progressively, without requiring
-separate installations. Read [integrations](references/integrations.md) for
+separate installations. Apply them within this skill's scope, reference choice,
+aesthetic constraints and autonomous mode. Check both cleanliness and expression:
+a tidy page that fits almost any product after renaming is not a strong result.
+Verify the reference's influence on the rendered composition, product coherence,
+actual fonts, mobile rhythm and primary-action access. DESIGN.md records decisions;
+it does not prove that fonts loaded or visual checks ran.
+Read [integrations](references/integrations.md) for
 Impeccable's launcher fallback and Agentation feedback. Disclose unavailable
 preview and verification.
 

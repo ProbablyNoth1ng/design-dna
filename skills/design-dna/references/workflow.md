@@ -2,19 +2,27 @@
 
 1. Discover: inspect applicable instructions, current UI, DESIGN.md and dependencies.
    Classify scope. Prefill known answers and ask only material unknowns.
-2. Research: for a full website build, inspect at least one relevant source from
-   each category: References, Color, Typography, Graphics, UI and Review. View
-   concrete pages/images for visual sources; search results or a gallery README
-   are insufficient. Replace inaccessible sources; log unavailable and inapplicable
-   ones separately. For each applied source record observation, borrowed principle,
-   product adaptation and application location. Compare three substantially
-   different directions and select the best fit. Smaller scopes use relevant stages.
+2. Research: for a full new website build, follow [research](research.md). Inspect
+   three complete actual sites with distinct compositions, compare their fit,
+   coherence and adaptability, then select one primary site after checking the
+   aesthetic constraints below. Inspect its mobile composition too. Record its
+   direct URL, separate gallery provenance, what transfers and what adapts, with
+   observation → principle → product adaptation → implementation location. Up to
+   two supporting references fill specific gaps. Research other catalog categories
+   only as needed. Replace inaccessible sources; label unavailable visual research
+   and proposed directions honestly. Autonomous choice needs no concept approval.
 3. Foundation: preserve the current kit/stack. For a new project choose a compatible
    foundation; specialist dependencies need a specific functional purpose.
 4. Identity: test fonts on the real heading and body, and palette roles on real
    elements. For a new brand avoid beige, cream, sand and purple palettes, generic
    purple-blue gradients and black surfaces with purple glow. An explicit user
    brand takes priority. Record decisions in DESIGN.md when writes are in scope.
+   Keep the other aesthetic bans during reference selection and review. Decorative
+   strikethroughs and marker strokes across headings are excluded by default; only
+   an explicit user request permits them. Completed tasks use a check mark and a
+   quiet state change. Do not require a separate decorative signature: composition,
+   typography, product demonstration or interaction can make a page memorable.
+   Do not derive the concept automatically from tasks → paper → marker.
 5. Structure: prioritize the visitor's action with appropriate sections and content.
    Dashboards need useful states; local businesses need authentic service/location
    information; portfolios need work. Never fabricate proof.
@@ -22,7 +30,12 @@
 7. Review after implementation: inspect desktop and mobile renders; read local
    Unslop for concrete findings and fixes, then local Impeccable for critique and
    applicable fixes. Reinspect visuals, behavior, accessibility and the chosen
-   direction. Fix up to three major issues per pass; after three cycles, report
+   direction. Check whether the primary reference visibly influences the actual
+   composition, the page is coherent and fits its product, and expression survives
+   the slop review. A clean page that fits almost any product after renaming still
+   needs work. Verify actual rendered fonts (including loading/fallback), mobile
+   rhythm and access to the primary action; a DESIGN.md entry proves none of these.
+   Fix up to three major issues per pass; after three cycles, report
    remaining findings. A justified stylistic deviation is allowed, but keep
    accessibility and interactions correct. Check generic design and excessive
    similarity to references. Review-only reports findings without edits. If
@@ -31,5 +44,6 @@
 8. Deliver: changes/specification, sources, assumptions, verification and limitations.
 
 Direct entry is normal: a typography fix starts at identity with existing tokens;
-a review starts at inspection; a reference-only request ends at research. Do not
+a review starts at inspection; a reference-only request ends at research. Small
+existing-site fixes do not require three new references. Do not
 turn these into a framework migration or a full project discovery session.

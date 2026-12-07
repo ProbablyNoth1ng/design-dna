@@ -6,6 +6,10 @@ The bundled Unslop and Impeccable folders are pinned source snapshots. Read thei
 SKILL.md files when the relevant stage begins and load only the references needed
 for this surface. Give a helper, if available, a narrow task such as component
 selection or critique with the brief and current decisions; do not restart discovery.
+Apply bundled guidance within the parent workflow's scope, primary-reference
+choice, aesthetic constraints and decision mode. It does not impose a separate
+decorative signature, literal product metaphor, new research tour or concept
+approval gate. Preserve composition and expression while fixing concrete findings.
 
 Run Unslop against rendered desktop and mobile results. Record concrete problems
 and fixes. Then use Impeccable's `reference/critique.md` and
