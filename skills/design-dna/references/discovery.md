@@ -42,7 +42,11 @@ Do not fabricate business facts. A truly required destructive-action choice cann
 be inferred. Existing targeted fixes proceed with local inspection.
 
 Use the brief template to summarize decisions and remaining assumptions. Do not
-insert a new approval gate into an authorized build. Respect requested plan review.
+insert unrelated approval gates into an authorized build. The reference count and
+user selection in [research](research.md) still apply to full new-site plans/builds
+and redesigns needing a new direction, including skip mode and complete briefs.
+Generic "you decide" does not delegate the reference choice. Respect requested
+plan review.
 
 In skip mode, deliver a concise brief containing chosen defaults, labeled placeholders
 and verification limits. Missing optional preferences remain assumptions in that

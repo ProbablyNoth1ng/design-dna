@@ -26,9 +26,11 @@ flowchart TD
     D -->|Collaborative| F[Discuss unresolved choices with the user]
     E --> G[Filter resources by relevance and constraints]
     F --> G
-    G --> H[Inspect three complete candidate websites]
+    G --> X[Ask how many references: 3, 5 or 7]
+    X --> H[Inspect the requested number of complete candidate websites]
     H --> I[Compare fit and composition; check aesthetic constraints]
-    I --> J[Choose one primary site and inspect its mobile composition]
+    I --> Y[Present direct links and wait for the user to choose]
+    Y --> J[Record the chosen primary site and inspect its mobile composition]
     J --> K[Test typography and palette with real content]
     K --> L[Choose compatible UI libraries and components]
     L --> M[Select graphics and purposeful interactions]
@@ -48,19 +50,28 @@ flowchart TD
 A complete brief or “you decide” allows autonomous work within the requested
 scope. Collaborative work discusses unresolved choices in sequence. Research,
 planning, creation, redesign and small edits enter at different stages.
-The full new-site path compares actual pages from first screen to ending, selects
-one primary reference and allows up to two supporting references for specific gaps.
+The full new-site planning/build path (also a redesign needing a new direction)
+asks how many references to show: 3, 5 or 7, unless already specified. It compares
+actual pages from first screen to ending and presents numbered direct links with
+short descriptions, product fit and limitations. The user can visit the sites;
+the agent waits for their primary-reference choice before finalizing the design
+plan or implementing. If none fits, it refines the search. An already explicitly
+chosen reference skips this selection round. Up to two supporting references can
+fill specific gaps.
 A gallery category or isolated section does not replace a site. SaaSFrame has no
 special priority; fonts, palettes, graphics and components are researched as needed,
 without a mandatory tour of the six resource categories. Small existing-site fixes
-preserve the current brand and do not restart three-site research.
+preserve the current brand and do not restart full-site research.
 Installation does not prove execution. Reference research must affect the result;
 reuse design principles without reproducing another brand. Review must lead to
 fixes when edits are authorized. The agent discloses tool and verification limits.
-Autonomous work reports its reference choice without waiting for concept approval.
+Generic “you decide”, skipped discovery and a complete brief do not waive reference
+selection. Only an explicit instruction to choose the reference for the user
+delegates that choice.
 Unavailable sources are replaced. With browsing refused, supplied screenshots can
 verify what they show; without visual evidence, the direction is an explicitly
-unverified proposal.
+unverified proposal. If research cannot be performed, the agent asks for a reference
+choice or explicit authorization to proceed without one.
 
 The existing aesthetic restrictions remain. Decorative strikethroughs and marker
 strokes across headings require an explicit user request; task completion uses a

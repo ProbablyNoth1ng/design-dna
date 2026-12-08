@@ -7,8 +7,10 @@ kits. Rank remaining matches by task, project type, industry, tags and stack; st
 ID order breaks ties. Return 1–3 sources per subtask with why, what to take, URL
 and next verification step. No matches is valid; never invent a catalog entry.
 
-For a full new website, first find three complete candidate sites with different
-compositions, then select one primary reference under [research](research.md).
+For a full new website plan/build or a redesign needing a new direction, ask for
+the reference count (3, 5 or 7), then find that many complete sites with different
+compositions. Present direct links and wait for the user to choose the primary
+reference under [research](research.md).
 The 1–3 source limit above is per resource subtask, not a substitute for inspecting
 those sites. Use suitable catalog sources and extra sources without privileging
 SaaSFrame. Inspect actual pages, not only gallery categories or section examples.

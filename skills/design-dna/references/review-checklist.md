@@ -5,6 +5,8 @@ problem and concrete fix. Preserve requested scope. If rendering is unavailable,
 label code-based findings and the missing visual checks.
 
 - Is the primary action clear? Does the layout reflect real content priority?
+- Was the primary reference chosen by the user or explicitly delegated, with the
+  selection recorded before finalizing the design plan or implementing?
 - Does the selected primary reference visibly influence the actual composition?
 - Is the page coherent and appropriate to its own product, with its own brand?
 - Has expression survived the slop review, or could almost any product use the

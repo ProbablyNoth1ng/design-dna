@@ -10,8 +10,9 @@ Existing stack, UI kit, brand, content and behavior boundaries.
 Palette roles; type families/scale/language coverage; spacing, widths and layout;
 icon family; surfaces/borders; interaction states; motion/reduced motion.
 
-## Candidate websites (full new website builds)
-Compare three complete actual sites with distinct compositions. For each: direct
+## Candidate websites (full new website plans/builds or a new redesign direction)
+Requested count (3, 5 or 7); shortlist presented; selection pending/chosen/delegated.
+Compare the requested number of complete sites with distinct compositions. For each: direct
 site URL, separate discovery/gallery URL if any, inspection evidence/status,
 purpose/audience fit, coherence, composition quality, applicability to real content
 and aesthetic-constraint compatibility checked before selection. Record why each
@@ -19,6 +20,7 @@ was selected or rejected. A gallery category or isolated section is insufficient
 For small existing-site fixes, mark this comparison not applicable with the scope.
 
 ## Primary reference
+- User's selection or explicit instruction delegating reference choice (leave pending until answered):
 - Selected site's direct URL:
 - Discovery/gallery URL (if any, separate from the site):
 - Why it fits the purpose, audience and primary action:

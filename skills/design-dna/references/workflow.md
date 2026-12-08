@@ -2,15 +2,20 @@
 
 1. Discover: inspect applicable instructions, current UI, DESIGN.md and dependencies.
    Classify scope. Prefill known answers and ask only material unknowns.
-2. Research: for a full new website build, follow [research](research.md). Inspect
-   three complete actual sites with distinct compositions, compare their fit,
-   coherence and adaptability, then select one primary site after checking the
-   aesthetic constraints below. Inspect its mobile composition too. Record its
+2. Research: for a full new website plan/build or a redesign needing a new visual
+   direction, follow [research](research.md). Ask for the candidate count (3, 5 or 7)
+   unless known. Inspect that many complete sites with distinct compositions and
+   compare fit, coherence, adaptability and the aesthetic constraints below.
+   Present numbered direct links with brief comparisons and wait for the user's
+   choice before finalizing the design plan or implementing. Then inspect the
+   chosen primary site's mobile composition. Record its
    direct URL, separate gallery provenance, what transfers and what adapts, with
    observation → principle → product adaptation → implementation location. Up to
    two supporting references fill specific gaps. Research other catalog categories
    only as needed. Replace inaccessible sources; label unavailable visual research
-   and proposed directions honestly. Autonomous choice needs no concept approval.
+   and proposed directions honestly. Generic delegation or skipped discovery does
+   not waive the reference choice; only explicit reference delegation does. An
+   already chosen user reference needs inspection, not another selection round.
 3. Foundation: preserve the current kit/stack. For a new project choose a compatible
    foundation; specialist dependencies need a specific functional purpose.
 4. Identity: test fonts on the real heading and body, and palette roles on real
@@ -45,5 +50,5 @@
 
 Direct entry is normal: a typography fix starts at identity with existing tokens;
 a review starts at inspection; a reference-only request ends at research. Small
-existing-site fixes do not require three new references. Do not
+existing-site fixes do not require a new reference shortlist. Do not
 turn these into a framework migration or a full project discovery session.

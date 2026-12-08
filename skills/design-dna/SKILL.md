@@ -56,15 +56,21 @@ that remains unresolved. Plan-only instructions authorize a plan.
 
 ## Research and select
 
-For full new website builds, follow [research](references/research.md): establish
-purpose, audience, primary action and constraints, then inspect three complete
-candidate websites with different compositions. Check aesthetic constraints before
-selecting one primary site; also inspect its mobile composition. Use up to two
+For full new website plans/builds or redesigns needing a new direction, follow
+[research](references/research.md): establish
+purpose, audience, primary action and constraints. Ask how many references to show
+(3, 5 or 7), unless already specified, then inspect that many complete candidate
+websites with different compositions. Check aesthetic constraints, present numbered
+direct links with a short comparison, and wait for the user to choose the primary
+site before finalizing its design plan or implementing. A recommendation is not a
+selection. A complete brief, skipped discovery or generic "you decide" does not
+skip this choice. If the user already explicitly chose a reference, use it without
+repeating the shortlist. Inspect the chosen site's mobile composition. Use up to two
 supporting references only for specific gaps. A gallery category or isolated
 section is not a full-site reference. Keep the primary site's recognizable visual
 logic while adapting the brand, content and functionality to this product.
 For narrower work use relevant examples only; small existing-site fixes do not
-restart three-site research. Record direct site URLs, separate gallery provenance,
+restart full-site research. Record direct site URLs, separate gallery provenance,
 observations, what transfers, what changes and exact implementation locations.
 User references may be URLs, screenshots, text or local attachment handles. Having
 no references is valid: research suitable examples when tools and permission allow.
@@ -72,8 +78,9 @@ Paid or inaccessible sources remain unverified; use public alternatives or suppl
 screenshots. If browsing is forbidden, use supplied material and label assumptions.
 
 Research fonts, palettes, graphics and components as the chosen direction needs
-them; visiting every catalog category is not required. In autonomous mode choose
-and report the primary reference without waiting for concept approval.
+them; visiting every catalog category is not required. Autonomous work still waits
+for the user's reference choice; only an explicit instruction to choose the
+reference for them delegates that decision.
 For resource choices read [resource-selection](references/resource-selection.md),
 then read [catalog.json](references/catalog.json).
 The catalog has exactly 30 resources in six categories. Its editorial metadata is

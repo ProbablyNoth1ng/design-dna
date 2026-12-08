@@ -2,8 +2,12 @@
 
 ## Unreleased
 
-- Full new-site research compares three complete sites and selects one primary
-  reference, including its mobile composition, with up to two supporting references.
+- Full new-site plans/builds and redesigns needing a new direction ask for 3, 5 or
+  7 complete references, present direct links and comparisons, and wait for the
+  user's primary-reference choice before finalizing the design plan or implementing.
+  Generic autonomous mode no longer skips selection. Explicit reference delegation
+  and already chosen references are respected; mobile inspection and up to two
+  supporting references remain.
 - Resource categories remain available on demand instead of mandatory coverage.
 - DESIGN.md records direct site/gallery URLs and verifiable reference adaptation.
 - Preserve aesthetic restrictions; decorative strikethroughs require explicit user
